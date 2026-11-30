@@ -1,8 +1,7 @@
 # aerosmart for Home Assistant (HACS)
 
 [![Release](https://img.shields.io/github/v/release/kayloehmann/aerosmart-modbus-hass)](https://github.com/kayloehmann/aerosmart-modbus-hass/releases/latest)
-[![Test](https://github.com/kayloehmann/aerosmart-modbus-hass/actions/workflows/test.yml/badge.svg)](https://github.com/kayloehmann/aerosmart-modbus-hass/actions/workflows/test.yml)
-[![Validate](https://github.com/kayloehmann/aerosmart-modbus-hass/actions/workflows/validate.yml/badge.svg)](https://github.com/kayloehmann/aerosmart-modbus-hass/actions/workflows/validate.yml)
+[Gitea Actions CI](https://gitea.loehmann.synology.me/kay/aerosmart-modbus-hass/actions)
 
 A HACS-installable custom integration for the aerosmart ventilation/heat-pump
 unit. It uses Home Assistant 2026.10's official shared Modbus connection API
