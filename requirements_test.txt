@@ -1,5 +1,5 @@
 # Keep the official test helper aligned with the Home Assistant pin.
-pytest-homeassistant==2026.12.1
+pytest-homeassistant==2026.12.2
 # Home Assistant installs integration dependencies at runtime; tests import the
 # Modbus mock backend before that installer runs.
 modbus-connection[tmodbus]==4.12.8
