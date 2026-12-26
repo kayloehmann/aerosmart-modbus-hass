@@ -32,19 +32,18 @@ jobs:
           args: >-
             git --redact --log-opts="--full-history --diff-merges=first-parent HEAD" .
 
-      - name: Lint, format and test with Python 3.14
+      - name: Lint, format and test with Python 3.15
         if: github.event_name != 'schedule'
         uses: docker://python:3.15.3-trixie@sha256:bf1790018a1e904806f82031ac24158b540ccbafd06f1912f4d9595cc3097861
         with:
           entrypoint: /bin/sh
           args: >-
-            -ec 'python -m pip install --disable-pip-version-check -r requirements_test.txt
+            -ec 'python -m pip install --disable-pip-version-check -r requirements_test.txt habluetooth==7.2.1
             && python -m pip install --disable-pip-version-check -r requirements.txt
             && { [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] ||
             { python -m ruff check . && python -m ruff format --check .; }; }
             && python -m pytest tests --verbose'
 
-      # Hassfest and HACS publish only linux/amd64. The Mac Studio backend emulates them.
       - name: Run Hassfest
         uses: docker://localhost/hassfest-arm:2026.12.2
 
