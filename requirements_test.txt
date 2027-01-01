@@ -2,7 +2,7 @@
 pytest-homeassistant==2026.12.4
 # Home Assistant installs integration dependencies at runtime; tests import the
 # Modbus mock backend before that installer runs.
-modbus-connection[tmodbus]==4.12.8
+modbus-connection[tmodbus]==4.12.9
 tmodbus==1.1.0
 pymodbus==3.13.1
 mypy
