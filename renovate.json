@@ -2,5 +2,14 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "description": "Pymodbus nur gemeinsam mit Home Assistant aktualisieren; HA 2026.12.4 benötigt pymodbus==3.13.1.",
+      "matchPackageNames": [
+        "pymodbus"
+      ],
+      "enabled": false
+    }
   ]
 }
